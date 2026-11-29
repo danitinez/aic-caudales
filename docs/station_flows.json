@@ -22,16 +22,16 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=26&z=1702278334",
       "station_name": "PICHI PICUN LEUFU (NUEVA)",
       "kind": "daily_mean",
-      "flow_m3s": 247.0,
-      "source_updated_on": "2026-11-28"
+      "flow_m3s": 366.0,
+      "source_updated_on": "2026-11-29"
     },
     "arroyito": {
       "station_id": "28",
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=28&z=1395268860",
       "station_name": "CAMPING Y.P.F.",
       "kind": "daily_mean",
-      "flow_m3s": 476.0,
-      "source_updated_on": "2026-11-28"
+      "flow_m3s": 475.0,
+      "source_updated_on": "2026-11-29"
     },
     "el_chanar_arroyito": {
       "station_id": "22",
