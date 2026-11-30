@@ -16,43 +16,43 @@
                 {
                     "date": "2026-11-30",
                     "day": {
-                        "icon_code": 1300,
-                        "estado": "Inestable",
+                        "icon_code": 1101,
+                        "estado": "Mayormente Despejado",
                         "temperature": 33,
-                        "wind": 21,
-                        "gusts": 21,
+                        "wind": 22,
+                        "gusts": 27,
                         "direction": "SE",
-                        "pressure": 1005
+                        "pressure": 1006
                     },
                     "night": {
                         "icon_code": 2301,
                         "estado": "Posibles Tormentas",
-                        "temperature": 12,
-                        "wind": 29,
-                        "gusts": 43,
-                        "direction": "E",
-                        "pressure": 1010
+                        "temperature": 15,
+                        "wind": 22,
+                        "gusts": 38,
+                        "direction": "SE",
+                        "pressure": 1008
                     }
                 },
                 {
                     "date": "2026-12-01",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
-                        "temperature": 30,
-                        "wind": 37,
-                        "gusts": 37,
+                        "icon_code": 1303,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones, Granizo",
+                        "temperature": 31,
+                        "wind": 36,
+                        "gusts": 42,
                         "direction": "SE",
-                        "pressure": 1011
+                        "pressure": 1009
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 4,
-                        "wind": 48,
-                        "gusts": 58,
+                        "temperature": 5,
+                        "wind": 52,
+                        "gusts": 60,
                         "direction": "E",
-                        "pressure": 1024
+                        "pressure": 1027
                     }
                 },
                 {
@@ -60,20 +60,20 @@
                     "day": {
                         "icon_code": 1100,
                         "estado": "Despejado",
-                        "temperature": 27,
-                        "wind": 33,
-                        "gusts": 33,
+                        "temperature": 25,
+                        "wind": 24,
+                        "gusts": 24,
                         "direction": "NE",
-                        "pressure": 1014
+                        "pressure": 1016
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 8,
-                        "wind": 30,
-                        "gusts": 30,
+                        "temperature": 10,
+                        "wind": 23,
+                        "gusts": 35,
                         "direction": "NE",
-                        "pressure": 1016
+                        "pressure": 1017
                     }
                 },
                 {
@@ -81,39 +81,39 @@
                     "day": {
                         "icon_code": 1105,
                         "estado": "Sol Radiante",
-                        "temperature": 33,
-                        "wind": 20,
-                        "gusts": 25,
+                        "temperature": 31,
+                        "wind": 19,
+                        "gusts": 19,
                         "direction": "NE",
-                        "pressure": 1007
+                        "pressure": 1011
                     },
                     "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 14,
-                        "wind": 15,
-                        "gusts": 18,
-                        "direction": "SE",
-                        "pressure": 1008
+                        "icon_code": 2100,
+                        "estado": "Despejado",
+                        "temperature": 15,
+                        "wind": 19,
+                        "gusts": 38,
+                        "direction": "NE",
+                        "pressure": 1013
                     }
                 },
                 {
                     "date": "2026-12-04",
                     "day": {
-                        "icon_code": 1301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 38,
-                        "wind": 21,
-                        "gusts": 31,
-                        "direction": "O",
-                        "pressure": 1000
+                        "icon_code": 1105,
+                        "estado": "Sol Radiante",
+                        "temperature": 37,
+                        "wind": 11,
+                        "gusts": 13,
+                        "direction": "E",
+                        "pressure": 1003
                     },
                     "night": {
                         "icon_code": 2300,
                         "estado": "Inestable",
-                        "temperature": 18,
-                        "wind": 37,
-                        "gusts": 60,
+                        "temperature": 21,
+                        "wind": 29,
+                        "gusts": 55,
                         "direction": "SO",
                         "pressure": 1004
                     }
@@ -121,22 +121,22 @@
                 {
                     "date": "2026-12-05",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
-                        "temperature": 35,
-                        "wind": 40,
-                        "gusts": 52,
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 36,
+                        "wind": 31,
+                        "gusts": 61,
                         "direction": "SO",
-                        "pressure": 1002
+                        "pressure": 1003
                     },
                     "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 12,
-                        "wind": 33,
-                        "gusts": 54,
-                        "direction": "SO",
-                        "pressure": 1007
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 18,
+                        "wind": 63,
+                        "gusts": 63,
+                        "direction": "O",
+                        "pressure": 1006
                     }
                 }
             ]
@@ -148,43 +148,43 @@
                 {
                     "date": "2026-11-30",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "icon_code": 1101,
+                        "estado": "Mayormente Despejado",
                         "temperature": 33,
-                        "wind": 28,
-                        "gusts": 28,
+                        "wind": 35,
+                        "gusts": 42,
                         "direction": "SE",
-                        "pressure": 1005
+                        "pressure": 1006
                     },
                     "night": {
-                        "icon_code": 2100,
-                        "estado": "",
-                        "temperature": 12,
-                        "wind": 29,
-                        "gusts": 47,
+                        "icon_code": 2301,
+                        "estado": "Posibles Tormentas",
+                        "temperature": 14,
+                        "wind": 34,
+                        "gusts": 50,
                         "direction": "SE",
-                        "pressure": 1010
+                        "pressure": 1008
                     }
                 },
                 {
                     "date": "2026-12-01",
                     "day": {
-                        "icon_code": 1300,
-                        "estado": "Inestable",
+                        "icon_code": 1302,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
                         "temperature": 30,
-                        "wind": 39,
-                        "gusts": 39,
+                        "wind": 35,
+                        "gusts": 45,
                         "direction": "SE",
-                        "pressure": 1011
+                        "pressure": 1009
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 4,
-                        "wind": 47,
-                        "gusts": 57,
-                        "direction": "E",
-                        "pressure": 1025
+                        "temperature": 5,
+                        "wind": 53,
+                        "gusts": 61,
+                        "direction": "SE",
+                        "pressure": 1027
                     }
                 },
                 {
@@ -192,41 +192,41 @@
                     "day": {
                         "icon_code": 1100,
                         "estado": "Despejado",
-                        "temperature": 26,
-                        "wind": 30,
-                        "gusts": 30,
+                        "temperature": 25,
+                        "wind": 21,
+                        "gusts": 21,
                         "direction": "NE",
-                        "pressure": 1014
+                        "pressure": 1017
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 9,
-                        "wind": 26,
-                        "gusts": 26,
+                        "temperature": 10,
+                        "wind": 19,
+                        "gusts": 30,
                         "direction": "NE",
-                        "pressure": 1016
+                        "pressure": 1018
                     }
                 },
                 {
                     "date": "2026-12-03",
                     "day": {
-                        "icon_code": 1101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 32,
-                        "wind": 18,
-                        "gusts": 22,
+                        "icon_code": 1105,
+                        "estado": "Sol Radiante",
+                        "temperature": 31,
+                        "wind": 17,
+                        "gusts": 17,
                         "direction": "NE",
-                        "pressure": 1007
+                        "pressure": 1011
                     },
                     "night": {
-                        "icon_code": 2101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 13,
+                        "icon_code": 2100,
+                        "estado": "Despejado",
+                        "temperature": 15,
                         "wind": 16,
-                        "gusts": 22,
-                        "direction": "E",
-                        "pressure": 1008
+                        "gusts": 25,
+                        "direction": "NE",
+                        "pressure": 1014
                     }
                 },
                 {
@@ -234,41 +234,41 @@
                     "day": {
                         "icon_code": 1105,
                         "estado": "Sol Radiante",
-                        "temperature": 39,
-                        "wind": 25,
-                        "gusts": 35,
-                        "direction": "NO",
-                        "pressure": 999
+                        "temperature": 36,
+                        "wind": 10,
+                        "gusts": 16,
+                        "direction": "SE",
+                        "pressure": 1003
                     },
                     "night": {
-                        "icon_code": 2104,
-                        "estado": "Cubierto",
-                        "temperature": 19,
-                        "wind": 39,
-                        "gusts": 70,
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 21,
+                        "wind": 12,
+                        "gusts": 30,
                         "direction": "SO",
-                        "pressure": 1003
+                        "pressure": 1005
                     }
                 },
                 {
                     "date": "2026-12-05",
                     "day": {
-                        "icon_code": 1104,
-                        "estado": "Cubierto",
-                        "temperature": 35,
-                        "wind": 47,
-                        "gusts": 55,
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 37,
+                        "wind": 23,
+                        "gusts": 27,
                         "direction": "SO",
                         "pressure": 1002
                     },
                     "night": {
-                        "icon_code": 2102,
-                        "estado": "Parcialmente Nublado",
-                        "temperature": 11,
-                        "wind": 35,
-                        "gusts": 54,
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 18,
+                        "wind": 40,
+                        "gusts": 59,
                         "direction": "SO",
-                        "pressure": 1007
+                        "pressure": 1005
                     }
                 }
             ]
@@ -283,82 +283,82 @@
                         "icon_code": 1300,
                         "estado": "Inestable",
                         "temperature": 29,
-                        "wind": 7,
-                        "gusts": 11,
-                        "direction": "SE",
+                        "wind": 8,
+                        "gusts": 10,
+                        "direction": "SO",
                         "pressure": 1007
                     },
                     "night": {
-                        "icon_code": 2100,
-                        "estado": "Despejado",
-                        "temperature": 11,
-                        "wind": 29,
-                        "gusts": 40,
-                        "direction": "E",
-                        "pressure": 1011
+                        "icon_code": 2301,
+                        "estado": "Posibles Tormentas",
+                        "temperature": 13,
+                        "wind": 14,
+                        "gusts": 26,
+                        "direction": "SE",
+                        "pressure": 1008
                     }
                 },
                 {
                     "date": "2026-12-01",
                     "day": {
-                        "icon_code": 1100,
-                        "estado": "Despejado",
-                        "temperature": 29,
-                        "wind": 31,
-                        "gusts": 31,
-                        "direction": "SE",
-                        "pressure": 1012
+                        "icon_code": 1301,
+                        "estado": "Posibles Tormentas",
+                        "temperature": 28,
+                        "wind": 35,
+                        "gusts": 35,
+                        "direction": "S",
+                        "pressure": 1010
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 6,
-                        "wind": 41,
-                        "gusts": 52,
-                        "direction": "NE",
-                        "pressure": 1024
+                        "temperature": 7,
+                        "wind": 44,
+                        "gusts": 54,
+                        "direction": "E",
+                        "pressure": 1027
                     }
                 },
                 {
                     "date": "2026-12-02",
                     "day": {
-                        "icon_code": 1100,
-                        "estado": "Despejado",
-                        "temperature": 25,
-                        "wind": 34,
-                        "gusts": 39,
+                        "icon_code": 1101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 24,
+                        "wind": 25,
+                        "gusts": 25,
                         "direction": "NE",
-                        "pressure": 1014
+                        "pressure": 1016
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 8,
-                        "wind": 27,
+                        "temperature": 10,
+                        "wind": 23,
                         "gusts": 36,
                         "direction": "NE",
-                        "pressure": 1016
+                        "pressure": 1017
                     }
                 },
                 {
                     "date": "2026-12-03",
                     "day": {
-                        "icon_code": 1101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 31,
-                        "wind": 22,
-                        "gusts": 25,
+                        "icon_code": 1100,
+                        "estado": "Despejado",
+                        "temperature": 29,
+                        "wind": 15,
+                        "gusts": 15,
                         "direction": "NE",
-                        "pressure": 1007
+                        "pressure": 1011
                     },
                     "night": {
-                        "icon_code": 2101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 10,
-                        "wind": 15,
-                        "gusts": 23,
+                        "icon_code": 2100,
+                        "estado": "Despejado",
+                        "temperature": 15,
+                        "wind": 20,
+                        "gusts": 33,
                         "direction": "NE",
-                        "pressure": 1008
+                        "pressure": 1013
                     }
                 },
                 {
@@ -366,41 +366,41 @@
                     "day": {
                         "icon_code": 1105,
                         "estado": "Sol Radiante",
-                        "temperature": 35,
-                        "wind": 10,
-                        "gusts": 23,
-                        "direction": "SO",
-                        "pressure": 1000
+                        "temperature": 34,
+                        "wind": 13,
+                        "gusts": 16,
+                        "direction": "NE",
+                        "pressure": 1003
                     },
                     "night": {
                         "icon_code": 2104,
                         "estado": "Cubierto",
-                        "temperature": 14,
-                        "wind": 46,
-                        "gusts": 67,
-                        "direction": "SO",
+                        "temperature": 18,
+                        "wind": 20,
+                        "gusts": 39,
+                        "direction": "S",
                         "pressure": 1005
                     }
                 },
                 {
                     "date": "2026-12-05",
                     "day": {
-                        "icon_code": 1104,
-                        "estado": "Cubierto",
-                        "temperature": 31,
-                        "wind": 30,
-                        "gusts": 45,
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 34,
+                        "wind": 26,
+                        "gusts": 38,
                         "direction": "SO",
-                        "pressure": 1003
+                        "pressure": 1004
                     },
                     "night": {
-                        "icon_code": 2102,
-                        "estado": "Parcialmente Nublado",
-                        "temperature": 12,
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 15,
                         "wind": 40,
-                        "gusts": 59,
-                        "direction": "SO",
-                        "pressure": 1008
+                        "gusts": 60,
+                        "direction": "O",
+                        "pressure": 1006
                     }
                 }
             ]
@@ -412,43 +412,43 @@
                 {
                     "date": "2026-11-30",
                     "day": {
-                        "icon_code": 1300,
-                        "estado": "Inestable",
+                        "icon_code": 1101,
+                        "estado": "Mayormente Despejado",
                         "temperature": 33,
-                        "wind": 21,
-                        "gusts": 21,
+                        "wind": 22,
+                        "gusts": 27,
                         "direction": "SE",
-                        "pressure": 1005
+                        "pressure": 1006
                     },
                     "night": {
                         "icon_code": 2301,
                         "estado": "Posibles Tormentas",
-                        "temperature": 12,
-                        "wind": 29,
-                        "gusts": 43,
-                        "direction": "E",
-                        "pressure": 1010
+                        "temperature": 15,
+                        "wind": 22,
+                        "gusts": 38,
+                        "direction": "SE",
+                        "pressure": 1008
                     }
                 },
                 {
                     "date": "2026-12-01",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
-                        "temperature": 30,
-                        "wind": 37,
-                        "gusts": 37,
+                        "icon_code": 1303,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones, Granizo",
+                        "temperature": 31,
+                        "wind": 36,
+                        "gusts": 42,
                         "direction": "SE",
-                        "pressure": 1011
+                        "pressure": 1009
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 4,
-                        "wind": 48,
-                        "gusts": 58,
+                        "temperature": 5,
+                        "wind": 52,
+                        "gusts": 60,
                         "direction": "E",
-                        "pressure": 1024
+                        "pressure": 1027
                     }
                 },
                 {
@@ -456,20 +456,20 @@
                     "day": {
                         "icon_code": 1100,
                         "estado": "Despejado",
-                        "temperature": 27,
-                        "wind": 33,
-                        "gusts": 33,
+                        "temperature": 25,
+                        "wind": 24,
+                        "gusts": 24,
                         "direction": "NE",
-                        "pressure": 1014
+                        "pressure": 1016
                     },
                     "night": {
                         "icon_code": 2100,
                         "estado": "Despejado",
-                        "temperature": 8,
-                        "wind": 30,
-                        "gusts": 30,
+                        "temperature": 10,
+                        "wind": 23,
+                        "gusts": 35,
                         "direction": "NE",
-                        "pressure": 1016
+                        "pressure": 1017
                     }
                 },
                 {
@@ -477,39 +477,39 @@
                     "day": {
                         "icon_code": 1105,
                         "estado": "Sol Radiante",
-                        "temperature": 33,
-                        "wind": 20,
-                        "gusts": 25,
+                        "temperature": 31,
+                        "wind": 19,
+                        "gusts": 19,
                         "direction": "NE",
-                        "pressure": 1007
+                        "pressure": 1011
                     },
                     "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 14,
-                        "wind": 15,
-                        "gusts": 18,
-                        "direction": "SE",
-                        "pressure": 1008
+                        "icon_code": 2100,
+                        "estado": "Despejado",
+                        "temperature": 15,
+                        "wind": 19,
+                        "gusts": 38,
+                        "direction": "NE",
+                        "pressure": 1013
                     }
                 },
                 {
                     "date": "2026-12-04",
                     "day": {
-                        "icon_code": 1301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 38,
-                        "wind": 21,
-                        "gusts": 31,
-                        "direction": "O",
-                        "pressure": 1000
+                        "icon_code": 1105,
+                        "estado": "Sol Radiante",
+                        "temperature": 37,
+                        "wind": 11,
+                        "gusts": 13,
+                        "direction": "E",
+                        "pressure": 1003
                     },
                     "night": {
                         "icon_code": 2300,
                         "estado": "Inestable",
-                        "temperature": 18,
-                        "wind": 37,
-                        "gusts": 60,
+                        "temperature": 21,
+                        "wind": 29,
+                        "gusts": 55,
                         "direction": "SO",
                         "pressure": 1004
                     }
@@ -517,22 +517,22 @@
                 {
                     "date": "2026-12-05",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
-                        "temperature": 35,
-                        "wind": 40,
-                        "gusts": 52,
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 36,
+                        "wind": 31,
+                        "gusts": 61,
                         "direction": "SO",
-                        "pressure": 1002
+                        "pressure": 1003
                     },
                     "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 12,
-                        "wind": 33,
-                        "gusts": 54,
-                        "direction": "SO",
-                        "pressure": 1007
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 18,
+                        "wind": 63,
+                        "gusts": 63,
+                        "direction": "O",
+                        "pressure": 1006
                     }
                 }
             ]
