@@ -25,11 +25,14 @@ sudo locale-gen
 locale -a | grep -i es_ES   # debe listar es_ES.utf8
 ```
 
-### 2. Notificaciones por Telegram (opcional)
+### 2. Notificaciones: log local + resumen diario
 
-`scripts/run_publish_on_pi.sh` avisa por Telegram cuando el publish falla y
-manda un resumen cuando publica OK (ver `scripts/notify_telegram.sh`). Sin
-configurar, no-opea en silencio.
+Cada corrida horaria **no** manda mensajes: `scripts/notify_telegram.sh`
+registra una línea por corrida en `logs/publish_events.log` (TSV:
+`timestamp ART`, `OK|NOCHANGES|FAIL|INFO`, detalle). Una sola vez por día, a
+las **21:00 ART**, `scripts/send_daily_digest.py` manda por Telegram el balance
+del período (corridas, publicadas, sin cambios, fallos y avisos del journal) y
+rota el log a `logs/archive/`.
 
 ```bash
 cp deploy/.env.example deploy/.env
@@ -37,28 +40,33 @@ $EDITOR deploy/.env   # completar TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID
 ```
 
 `deploy/.env` no se commitea (cubierto por el `.env` de `.gitignore`). Para
-probar el envío a mano:
+probar el resumen a mano:
 
 ```bash
-source scripts/notify_telegram.sh
-set -a && source deploy/.env && set +a
-notify_telegram "test desde la Pi"
+python3 scripts/send_daily_digest.py --dry-run   # imprime, no manda
+sudo systemctl start caudalguru-digest.service   # manda de verdad
 ```
+
+Para volver al aviso inmediato en cada corrida (útil al depurar):
+`CAUDAL_NOTIFY_IMMEDIATE=1` en `deploy/.env`.
 
 ### 3. Unidades systemd
 
 ```bash
-sudo cp deploy/systemd/aic-caudales.{service,timer} /etc/systemd/system/
+sudo cp deploy/systemd/aic-caudales.{service,timer} \
+        deploy/systemd/caudalguru-digest.{service,timer} /etc/systemd/system/
 sudo systemctl daemon-reload
-sudo systemctl enable --now aic-caudales.timer
+sudo systemctl enable --now aic-caudales.timer caudalguru-digest.timer
 ```
 
 ## Operación
 
 ```bash
 sudo systemctl start aic-caudales.service   # corrida manual
-systemctl list-timers aic-caudales.timer    # próxima ejecución
+systemctl list-timers aic-caudales.timer caudalguru-digest.timer
 journalctl -u aic-caudales.service -e       # logs de la última corrida
+tail -20 logs/publish_events.log            # eventos desde el último resumen
+ls logs/digest_*.log                        # resúmenes ya enviados
 ```
 
 Verificación post-corrida en producción (deben responder 200 y con fecha
