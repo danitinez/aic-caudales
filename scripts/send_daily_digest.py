@@ -210,12 +210,16 @@ def main() -> int:
         since = now.replace(hour=0, minute=0, second=0, microsecond=0)
 
     events = [e for e in parse_events(EVENTS_LOG) if since <= e[0] <= now]
-    if not events and not args.always and not args.dry_run:
-        print(f"[digest] sin eventos desde {since.isoformat()}; no se manda nada")
+    journal = journal_lines(since)
+    starts = sum(1 for line in journal if "Starting Scraping y publish" in line)
+    # Sin eventos y sin corridas en el journal = la Pi estuvo apagada: no hay
+    # nada que contar. Si hubo corridas pero ningún evento, se manda igual
+    # (es justamente la señal de que el pipeline no está registrando).
+    if not events and not starts and not args.always and not args.dry_run:
+        print(f"[digest] sin eventos ni corridas desde {since.isoformat()}; no se manda nada")
         LAST_DIGEST.write_text(str(now.timestamp()))
         return 0
 
-    journal = journal_lines(since)
     message = build_message(events, since, now, journal)
 
     if args.dry_run:
