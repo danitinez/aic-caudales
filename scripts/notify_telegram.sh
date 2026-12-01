@@ -2,11 +2,13 @@
 # Registro local de cada corrida del pipeline + (opcional) notificación
 # inmediata por Telegram. Pensado para ser `source`ado, no ejecutado.
 #
-# Por defecto NO manda nada por Telegram: cada evento queda en una línea de
+# Por defecto NO manda los OK por Telegram: cada evento queda en una línea de
 # logs/publish_events.log y el resumen sale una sola vez por día a las 21:00
 # ART vía scripts/send_daily_digest.py (caudalguru-digest.timer).
+# Excepción: los eventos FAIL se mandan al instante (y además quedan en el
+# resumen de la noche).
 #
-# Para volver al aviso inmediato (p. ej. mientras se depura algo):
+# Para volver al aviso inmediato de todo (p. ej. mientras se depura algo):
 #   CAUDAL_NOTIFY_IMMEDIATE=1 systemctl start aic-caudales.service
 # o exportar CAUDAL_NOTIFY_IMMEDIATE=1 en deploy/.env.
 #
@@ -33,14 +35,15 @@ record_event() {
 }
 
 # notify_telegram <mensaje> [STATUS]
-# Loguea siempre; manda por Telegram sólo si CAUDAL_NOTIFY_IMMEDIATE=1.
+# Loguea siempre. Manda por Telegram al instante sólo si STATUS=FAIL (los
+# fallos no pueden esperar al resumen de la noche) o si CAUDAL_NOTIFY_IMMEDIATE=1.
 notify_telegram() {
     local message="$1"
     local status="${2:-INFO}"
 
     record_event "$status" "$message"
 
-    if [ "${CAUDAL_NOTIFY_IMMEDIATE:-0}" != "1" ]; then
+    if [ "${CAUDAL_NOTIFY_IMMEDIATE:-0}" != "1" ] && [ "$status" != "FAIL" ]; then
         return 0
     fi
     if [ -z "${TELEGRAM_BOT_TOKEN:-}" ] || [ -z "${TELEGRAM_CHAT_ID:-}" ]; then

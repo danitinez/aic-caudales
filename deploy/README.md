@@ -27,12 +27,13 @@ locale -a | grep -i es_ES   # debe listar es_ES.utf8
 
 ### 2. Notificaciones: log local + resumen diario
 
-Cada corrida horaria **no** manda mensajes: `scripts/notify_telegram.sh`
+Cada corrida horaria **no** manda los OK: `scripts/notify_telegram.sh`
 registra una línea por corrida en `logs/publish_events.log` (TSV:
-`timestamp ART`, `OK|NOCHANGES|FAIL|INFO`, detalle). Una sola vez por día, a
-las **21:00 ART**, `scripts/send_daily_digest.py` manda por Telegram el balance
-del período (corridas, publicadas, sin cambios, fallos y avisos del journal) y
-rota el log a `logs/archive/`.
+`timestamp ART`, `OK|NOCHANGES|FAIL|INFO`, detalle). Los **fallos sí se mandan
+al instante** por Telegram. Una sola vez por día, a las **21:00 ART**,
+`scripts/send_daily_digest.py` manda el balance del período (corridas,
+publicadas, sin cambios, fallos y avisos del journal) y rota el log a
+`logs/archive/`.
 
 ```bash
 cp deploy/.env.example deploy/.env
