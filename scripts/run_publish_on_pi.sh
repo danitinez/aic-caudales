@@ -26,7 +26,7 @@ fi
 # que notifica a mano antes de salir.
 trap 'notify_telegram "❌ aic-caudales: falló el publish en la Pi (línea ${LINENO})
 Comando: ${BASH_COMMAND}
-Logs: journalctl -u aic-caudales.service -e"' ERR
+Logs: journalctl -u aic-caudales.service -e" FAIL' ERR
 
 # DataGatherer parsea fechas en castellano ("viernes, 11 de julio de 2026").
 export LC_ALL=es_ES.UTF-8 LANG=es_ES.UTF-8
@@ -39,7 +39,7 @@ echo "==> Sync del repo (${BRANCH})"
 current_branch=$(git rev-parse --abbrev-ref HEAD)
 if [ "$current_branch" != "$BRANCH" ]; then
     echo "ERROR: el repo está en '$current_branch', se esperaba '$BRANCH'; no se corre el publish." >&2
-    notify_telegram "❌ aic-caudales: el repo en la Pi está en '$current_branch', se esperaba '$BRANCH'; no se corrió el publish."
+    notify_telegram "❌ aic-caudales: el repo en la Pi está en '$current_branch', se esperaba '$BRANCH'; no se corrió el publish." FAIL
     exit 1
 fi
 git fetch origin
@@ -75,6 +75,7 @@ echo "==> Publish"
 changed_files="$(git status --porcelain -- docs/)"
 if [ -z "$changed_files" ]; then
     echo "Sin cambios en docs/; no hay nada que publicar."
+    notify_telegram "Sin cambios en docs/ (nada para publicar)." NOCHANGES
     exit 0
 fi
 
@@ -84,4 +85,4 @@ git push origin "$BRANCH"
 echo "==> Publicado OK"
 
 notify_telegram "✅ aic-caudales publicado ($(LC_ALL=C date -u '+%Y-%m-%d %H:%M UTC'))
-$(echo "$changed_files" | awk '{print "• "$2}')"
+$(echo "$changed_files" | awk '{print "• "$2}')" OK

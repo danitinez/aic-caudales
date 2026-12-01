@@ -1,0 +1,13 @@
+[Unit]
+Description=Resumen diario de caudalguru a las 21:00 ART
+
+[Timer]
+# Hora argentina (UTC-3, sin horario de verano). El resto del día el pipeline
+# sólo escribe en logs/publish_events.log; este timer manda un único mensaje.
+OnCalendar=*-*-* 21:00:00 America/Argentina/Salta
+AccuracySec=1min
+# Si la Pi estaba apagada a las 21:00, el resumen sale al arrancar.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

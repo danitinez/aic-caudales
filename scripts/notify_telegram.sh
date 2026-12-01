@@ -1,10 +1,48 @@
 #!/usr/bin/env bash
-# Notificaciones por Telegram para el pipeline de publish en la Pi (ver
-# scripts/run_publish_on_pi.sh y deploy/.env.example). Pensado para ser
-# `source`ado, no ejecutado directamente.
+# Registro local de cada corrida del pipeline + (opcional) notificación
+# inmediata por Telegram. Pensado para ser `source`ado, no ejecutado.
+#
+# Por defecto NO manda nada por Telegram: cada evento queda en una línea de
+# logs/publish_events.log y el resumen sale una sola vez por día a las 21:00
+# ART vía scripts/send_daily_digest.py (caudalguru-digest.timer).
+#
+# Para volver al aviso inmediato (p. ej. mientras se depura algo):
+#   CAUDAL_NOTIFY_IMMEDIATE=1 systemctl start aic-caudales.service
+# o exportar CAUDAL_NOTIFY_IMMEDIATE=1 en deploy/.env.
+#
+# Formato de cada línea (TSV, una por corrida):
+#   <ISO8601 con offset ART>\t<OK|NOCHANGES|FAIL|INFO>\t<detalle en una línea>
 
+CAUDAL_REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+CAUDAL_LOG_DIR="${CAUDAL_LOG_DIR:-$CAUDAL_REPO_DIR/logs}"
+CAUDAL_EVENTS_LOG="$CAUDAL_LOG_DIR/publish_events.log"
+
+# record_event <STATUS> <mensaje...>
+# Deja el evento en disco. No hace fallar la corrida si no puede loguear.
+record_event() {
+    local status="$1"
+    shift
+    local detail="$*"
+    mkdir -p "$CAUDAL_LOG_DIR" 2>/dev/null || true
+    # Una línea por evento: colapsar saltos de línea y tabs.
+    detail="$(printf '%s' "$detail" | tr '\n\t' '  ' | sed -e 's/  */ /g' -e 's/^ //' -e 's/ $//')"
+    printf '%s\t%s\t%s\n' \
+        "$(TZ=America/Argentina/Salta date +%Y-%m-%dT%H:%M:%S%z)" \
+        "$status" \
+        "$detail" >>"$CAUDAL_EVENTS_LOG" 2>/dev/null || true
+}
+
+# notify_telegram <mensaje> [STATUS]
+# Loguea siempre; manda por Telegram sólo si CAUDAL_NOTIFY_IMMEDIATE=1.
 notify_telegram() {
     local message="$1"
+    local status="${2:-INFO}"
+
+    record_event "$status" "$message"
+
+    if [ "${CAUDAL_NOTIFY_IMMEDIATE:-0}" != "1" ]; then
+        return 0
+    fi
     if [ -z "${TELEGRAM_BOT_TOKEN:-}" ] || [ -z "${TELEGRAM_CHAT_ID:-}" ]; then
         return 0
     fi
