@@ -14,7 +14,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station_name": "COMPENSADOR EL CHANAR",
       "kind": "daily_mean",
-      "flow_m3s": 434.0,
+      "flow_m3s": 433.0,
       "source_updated_on": "2026-12-03"
     },
     "pichi_picun_leufu": {
@@ -38,7 +38,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=22&z=1343599674",
       "station_name": "ALLEN",
       "kind": "daily_mean",
-      "flow_m3s": 795.0,
+      "flow_m3s": 788.0,
       "source_updated_on": "2026-12-03"
     }
   }
