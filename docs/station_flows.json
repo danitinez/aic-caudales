@@ -6,7 +6,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=126&z=1475110325",
       "station_name": "PORTEZUELO GRANDE",
       "kind": "rating_curve",
-      "flow_m3s": 17.0,
+      "flow_m3s": 16.0,
       "source_updated_on": "2026-12-04"
     },
     "el_chanar": {
@@ -14,7 +14,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station_name": "COMPENSADOR EL CHANAR",
       "kind": "daily_mean",
-      "flow_m3s": 433.0,
+      "flow_m3s": 443.0,
       "source_updated_on": "2026-12-04"
     },
     "pichi_picun_leufu": {
@@ -30,7 +30,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=28&z=1395268860",
       "station_name": "CAMPING Y.P.F.",
       "kind": "daily_mean",
-      "flow_m3s": 484.0,
+      "flow_m3s": 483.0,
       "source_updated_on": "2026-12-04"
     },
     "el_chanar_arroyito": {
@@ -38,7 +38,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=22&z=1343599674",
       "station_name": "ALLEN",
       "kind": "daily_mean",
-      "flow_m3s": 788.0,
+      "flow_m3s": 791.0,
       "source_updated_on": "2026-12-04"
     }
   }
