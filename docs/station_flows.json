@@ -6,7 +6,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=126&z=1475110325",
       "station_name": "PORTEZUELO GRANDE",
       "kind": "rating_curve",
-      "flow_m3s": 18.0,
+      "flow_m3s": 17.0,
       "source_updated_on": "2026-12-04"
     },
     "el_chanar": {
@@ -22,7 +22,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=26&z=1702278334",
       "station_name": "PICHI PICUN LEUFU (NUEVA)",
       "kind": "daily_mean",
-      "flow_m3s": 205.0,
+      "flow_m3s": 258.0,
       "source_updated_on": "2026-12-04"
     },
     "arroyito": {
@@ -30,7 +30,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=28&z=1395268860",
       "station_name": "CAMPING Y.P.F.",
       "kind": "daily_mean",
-      "flow_m3s": 486.0,
+      "flow_m3s": 484.0,
       "source_updated_on": "2026-12-04"
     },
     "el_chanar_arroyito": {
