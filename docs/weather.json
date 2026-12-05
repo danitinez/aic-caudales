@@ -14,27 +14,6 @@
             "city_name": "El Cha\u00f1ar",
             "days": [
                 {
-                    "date": "2026-12-04",
-                    "day": {
-                        "icon_code": 1101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 34,
-                        "wind": 31,
-                        "gusts": 31,
-                        "direction": "NE",
-                        "pressure": 1006
-                    },
-                    "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 18,
-                        "wind": 36,
-                        "gusts": 48,
-                        "direction": "NE",
-                        "pressure": 1006
-                    }
-                },
-                {
                     "date": "2026-12-05",
                     "day": {
                         "icon_code": 1301,
@@ -138,6 +117,27 @@
                         "direction": "SO",
                         "pressure": 1009
                     }
+                },
+                {
+                    "date": "2026-12-10",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 27,
+                        "wind": 28,
+                        "gusts": 28,
+                        "direction": "SO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 12,
+                        "wind": 25,
+                        "gusts": 36,
+                        "direction": "SO",
+                        "pressure": 1008
+                    }
                 }
             ]
         },
@@ -145,27 +145,6 @@
             "city_id": "1054",
             "city_name": "Neuqu\u00e9n",
             "days": [
-                {
-                    "date": "2026-12-04",
-                    "day": {
-                        "icon_code": 1101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 33,
-                        "wind": 29,
-                        "gusts": 33,
-                        "direction": "NE",
-                        "pressure": 1006
-                    },
-                    "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 17,
-                        "wind": 36,
-                        "gusts": 44,
-                        "direction": "NE",
-                        "pressure": 1007
-                    }
-                },
                 {
                     "date": "2026-12-05",
                     "day": {
@@ -270,6 +249,27 @@
                         "direction": "SO",
                         "pressure": 1008
                     }
+                },
+                {
+                    "date": "2026-12-10",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 27,
+                        "wind": 29,
+                        "gusts": 29,
+                        "direction": "SO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2103,
+                        "estado": "Mayormente Cubierto",
+                        "temperature": 11,
+                        "wind": 23,
+                        "gusts": 41,
+                        "direction": "O",
+                        "pressure": 1008
+                    }
                 }
             ]
         },
@@ -277,27 +277,6 @@
             "city_id": "1077",
             "city_name": "Pic\u00fan Leuf\u00fa",
             "days": [
-                {
-                    "date": "2026-12-04",
-                    "day": {
-                        "icon_code": 1301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 32,
-                        "wind": 23,
-                        "gusts": 27,
-                        "direction": "NE",
-                        "pressure": 1005
-                    },
-                    "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 17,
-                        "wind": 30,
-                        "gusts": 41,
-                        "direction": "NE",
-                        "pressure": 1006
-                    }
-                },
                 {
                     "date": "2026-12-05",
                     "day": {
@@ -402,6 +381,27 @@
                         "direction": "SO",
                         "pressure": 1010
                     }
+                },
+                {
+                    "date": "2026-12-10",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 25,
+                        "wind": 26,
+                        "gusts": 26,
+                        "direction": "SO",
+                        "pressure": 1006
+                    },
+                    "night": {
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 11,
+                        "wind": 26,
+                        "gusts": 41,
+                        "direction": "SO",
+                        "pressure": 1008
+                    }
                 }
             ]
         },
@@ -409,27 +409,6 @@
             "city_id": "1082",
             "city_name": "A\u00f1elo",
             "days": [
-                {
-                    "date": "2026-12-04",
-                    "day": {
-                        "icon_code": 1101,
-                        "estado": "Mayormente Despejado",
-                        "temperature": 34,
-                        "wind": 31,
-                        "gusts": 31,
-                        "direction": "NE",
-                        "pressure": 1006
-                    },
-                    "night": {
-                        "icon_code": 2301,
-                        "estado": "Posibles Tormentas",
-                        "temperature": 18,
-                        "wind": 36,
-                        "gusts": 48,
-                        "direction": "NE",
-                        "pressure": 1006
-                    }
-                },
                 {
                     "date": "2026-12-05",
                     "day": {
@@ -533,6 +512,27 @@
                         "gusts": 56,
                         "direction": "SO",
                         "pressure": 1009
+                    }
+                },
+                {
+                    "date": "2026-12-10",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 27,
+                        "wind": 28,
+                        "gusts": 28,
+                        "direction": "SO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 12,
+                        "wind": 25,
+                        "gusts": 36,
+                        "direction": "SO",
+                        "pressure": 1008
                     }
                 }
             ]
