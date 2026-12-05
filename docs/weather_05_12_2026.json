@@ -148,8 +148,8 @@
                 {
                     "date": "2026-12-05",
                     "day": {
-                        "icon_code": 1302,
-                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "icon_code": 1301,
+                        "estado": "Posibles Tormentas",
                         "temperature": 31,
                         "wind": 44,
                         "gusts": 44,
