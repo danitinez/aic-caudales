@@ -6,7 +6,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=126&z=1475110325",
       "station_name": "PORTEZUELO GRANDE",
       "kind": "rating_curve",
-      "flow_m3s": 19.0,
+      "flow_m3s": 18.0,
       "source_updated_on": "2026-12-10"
     },
     "el_chanar": {
@@ -22,7 +22,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=26&z=1702278334",
       "station_name": "PICHI PICUN LEUFU (NUEVA)",
       "kind": "daily_mean",
-      "flow_m3s": 220.0,
+      "flow_m3s": 354.0,
       "source_updated_on": "2026-12-10"
     },
     "arroyito": {
@@ -38,7 +38,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=22&z=1343599674",
       "station_name": "ALLEN",
       "kind": "daily_mean",
-      "flow_m3s": 810.0,
+      "flow_m3s": 816.0,
       "source_updated_on": "2026-12-10"
     }
   }
