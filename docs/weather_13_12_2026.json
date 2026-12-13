@@ -1,0 +1,541 @@
+{
+    "version": "v1.0.0",
+    "last_update": "2026-12-13",
+    "section_cities": {
+        "portezuelo_grande": "1082",
+        "el_chanar": "1015",
+        "pichi_picun_leufu": "1077",
+        "arroyito": "1054",
+        "el_chanar_arroyito": "1054"
+    },
+    "cities": [
+        {
+            "city_id": "1015",
+            "city_name": "El Cha\u00f1ar",
+            "days": [
+                {
+                    "date": "2026-12-12",
+                    "day": {
+                        "icon_code": 1302,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "temperature": 26,
+                        "wind": 13,
+                        "gusts": 18,
+                        "direction": "E",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 8,
+                        "wind": 20,
+                        "gusts": 33,
+                        "direction": "S",
+                        "pressure": 1009
+                    }
+                },
+                {
+                    "date": "2026-12-13",
+                    "day": {
+                        "icon_code": 1301,
+                        "estado": "Posibles Tormentas",
+                        "temperature": 27,
+                        "wind": 29,
+                        "gusts": 38,
+                        "direction": "SO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2103,
+                        "estado": "",
+                        "temperature": 9,
+                        "wind": 42,
+                        "gusts": 48,
+                        "direction": "O",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-14",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 26,
+                        "wind": 37,
+                        "gusts": 37,
+                        "direction": "SO",
+                        "pressure": 1009
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 10,
+                        "wind": 19,
+                        "gusts": 21,
+                        "direction": "NE",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-15",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 32,
+                        "wind": 24,
+                        "gusts": 24,
+                        "direction": "S",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 12,
+                        "wind": 21,
+                        "gusts": 33,
+                        "direction": "SO",
+                        "pressure": 1006
+                    }
+                },
+                {
+                    "date": "2026-12-16",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 31,
+                        "wind": 20,
+                        "gusts": 34,
+                        "direction": "O",
+                        "pressure": 1000
+                    },
+                    "night": {
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 14,
+                        "wind": 46,
+                        "gusts": 64,
+                        "direction": "SO",
+                        "pressure": 1004
+                    }
+                },
+                {
+                    "date": "2026-12-17",
+                    "day": {
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 29,
+                        "wind": 41,
+                        "gusts": 57,
+                        "direction": "SO",
+                        "pressure": 1000
+                    },
+                    "night": {
+                        "icon_code": 2101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 11,
+                        "wind": 52,
+                        "gusts": 59,
+                        "direction": "O",
+                        "pressure": 1006
+                    }
+                }
+            ]
+        },
+        {
+            "city_id": "1054",
+            "city_name": "Neuqu\u00e9n",
+            "days": [
+                {
+                    "date": "2026-12-12",
+                    "day": {
+                        "icon_code": 1303,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones, Granizo",
+                        "temperature": 25,
+                        "wind": 18,
+                        "gusts": 18,
+                        "direction": "NE",
+                        "pressure": 1004
+                    },
+                    "night": {
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 8,
+                        "wind": 20,
+                        "gusts": 36,
+                        "direction": "SO",
+                        "pressure": 1009
+                    }
+                },
+                {
+                    "date": "2026-12-13",
+                    "day": {
+                        "icon_code": 1301,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "temperature": 27,
+                        "wind": 34,
+                        "gusts": 44,
+                        "direction": "NO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2103,
+                        "estado": "",
+                        "temperature": 9,
+                        "wind": 46,
+                        "gusts": 51,
+                        "direction": "SO",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-14",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 25,
+                        "wind": 32,
+                        "gusts": 32,
+                        "direction": "SO",
+                        "pressure": 1009
+                    },
+                    "night": {
+                        "icon_code": 2101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 10,
+                        "wind": 20,
+                        "gusts": 33,
+                        "direction": "E",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-15",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 31,
+                        "wind": 24,
+                        "gusts": 27,
+                        "direction": "S",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 13,
+                        "wind": 36,
+                        "gusts": 55,
+                        "direction": "O",
+                        "pressure": 1005
+                    }
+                },
+                {
+                    "date": "2026-12-16",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 31,
+                        "wind": 25,
+                        "gusts": 44,
+                        "direction": "O",
+                        "pressure": 1000
+                    },
+                    "night": {
+                        "icon_code": 2103,
+                        "estado": "Mayormente Cubierto",
+                        "temperature": 11,
+                        "wind": 50,
+                        "gusts": 69,
+                        "direction": "SO",
+                        "pressure": 1004
+                    }
+                },
+                {
+                    "date": "2026-12-17",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 28,
+                        "wind": 46,
+                        "gusts": 65,
+                        "direction": "O",
+                        "pressure": 1001
+                    },
+                    "night": {
+                        "icon_code": 2100,
+                        "estado": "Despejado",
+                        "temperature": 11,
+                        "wind": 50,
+                        "gusts": 61,
+                        "direction": "O",
+                        "pressure": 1005
+                    }
+                }
+            ]
+        },
+        {
+            "city_id": "1077",
+            "city_name": "Pic\u00fan Leuf\u00fa",
+            "days": [
+                {
+                    "date": "2026-12-12",
+                    "day": {
+                        "icon_code": 1302,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "temperature": 25,
+                        "wind": 20,
+                        "gusts": 30,
+                        "direction": "SE",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 8,
+                        "wind": 46,
+                        "gusts": 58,
+                        "direction": "SO",
+                        "pressure": 1009
+                    }
+                },
+                {
+                    "date": "2026-12-13",
+                    "day": {
+                        "icon_code": 1301,
+                        "estado": "",
+                        "temperature": 26,
+                        "wind": 24,
+                        "gusts": 40,
+                        "direction": "O",
+                        "pressure": 1004
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 9,
+                        "wind": 44,
+                        "gusts": 53,
+                        "direction": "SO",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-14",
+                    "day": {
+                        "icon_code": 1101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 24,
+                        "wind": 38,
+                        "gusts": 38,
+                        "direction": "SO",
+                        "pressure": 1009
+                    },
+                    "night": {
+                        "icon_code": 2101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 10,
+                        "wind": 20,
+                        "gusts": 33,
+                        "direction": "NE",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-15",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 30,
+                        "wind": 24,
+                        "gusts": 29,
+                        "direction": "E",
+                        "pressure": 1002
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 10,
+                        "wind": 33,
+                        "gusts": 48,
+                        "direction": "SO",
+                        "pressure": 1006
+                    }
+                },
+                {
+                    "date": "2026-12-16",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 29,
+                        "wind": 23,
+                        "gusts": 55,
+                        "direction": "SO",
+                        "pressure": 1001
+                    },
+                    "night": {
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 9,
+                        "wind": 44,
+                        "gusts": 53,
+                        "direction": "SO",
+                        "pressure": 1005
+                    }
+                },
+                {
+                    "date": "2026-12-17",
+                    "day": {
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 24,
+                        "wind": 39,
+                        "gusts": 48,
+                        "direction": "SO",
+                        "pressure": 1002
+                    },
+                    "night": {
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 10,
+                        "wind": 35,
+                        "gusts": 50,
+                        "direction": "O",
+                        "pressure": 1006
+                    }
+                }
+            ]
+        },
+        {
+            "city_id": "1082",
+            "city_name": "A\u00f1elo",
+            "days": [
+                {
+                    "date": "2026-12-12",
+                    "day": {
+                        "icon_code": 1302,
+                        "estado": "Tormentas El\u00e9ctricas, Lluvias y Chaparrones",
+                        "temperature": 26,
+                        "wind": 13,
+                        "gusts": 18,
+                        "direction": "E",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2300,
+                        "estado": "Inestable",
+                        "temperature": 8,
+                        "wind": 20,
+                        "gusts": 33,
+                        "direction": "S",
+                        "pressure": 1009
+                    }
+                },
+                {
+                    "date": "2026-12-13",
+                    "day": {
+                        "icon_code": 1301,
+                        "estado": "Posibles Tormentas",
+                        "temperature": 27,
+                        "wind": 29,
+                        "gusts": 38,
+                        "direction": "SO",
+                        "pressure": 1005
+                    },
+                    "night": {
+                        "icon_code": 2103,
+                        "estado": "",
+                        "temperature": 9,
+                        "wind": 42,
+                        "gusts": 48,
+                        "direction": "O",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-14",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 26,
+                        "wind": 37,
+                        "gusts": 37,
+                        "direction": "SO",
+                        "pressure": 1009
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 10,
+                        "wind": 19,
+                        "gusts": 21,
+                        "direction": "NE",
+                        "pressure": 1011
+                    }
+                },
+                {
+                    "date": "2026-12-15",
+                    "day": {
+                        "icon_code": 1102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 32,
+                        "wind": 24,
+                        "gusts": 24,
+                        "direction": "S",
+                        "pressure": 1003
+                    },
+                    "night": {
+                        "icon_code": 2102,
+                        "estado": "Parcialmente Nublado",
+                        "temperature": 12,
+                        "wind": 21,
+                        "gusts": 33,
+                        "direction": "SO",
+                        "pressure": 1006
+                    }
+                },
+                {
+                    "date": "2026-12-16",
+                    "day": {
+                        "icon_code": 1104,
+                        "estado": "Cubierto",
+                        "temperature": 31,
+                        "wind": 20,
+                        "gusts": 34,
+                        "direction": "O",
+                        "pressure": 1000
+                    },
+                    "night": {
+                        "icon_code": 2104,
+                        "estado": "Cubierto",
+                        "temperature": 14,
+                        "wind": 46,
+                        "gusts": 64,
+                        "direction": "SO",
+                        "pressure": 1004
+                    }
+                },
+                {
+                    "date": "2026-12-17",
+                    "day": {
+                        "icon_code": 1300,
+                        "estado": "Inestable",
+                        "temperature": 29,
+                        "wind": 41,
+                        "gusts": 57,
+                        "direction": "SO",
+                        "pressure": 1000
+                    },
+                    "night": {
+                        "icon_code": 2101,
+                        "estado": "Mayormente Despejado",
+                        "temperature": 11,
+                        "wind": 52,
+                        "gusts": 59,
+                        "direction": "O",
+                        "pressure": 1006
+                    }
+                }
+            ]
+        }
+    ]
+}
