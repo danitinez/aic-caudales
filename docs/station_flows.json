@@ -14,7 +14,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=37&z=1840266588",
       "station_name": "COMPENSADOR EL CHANAR",
       "kind": "daily_mean",
-      "flow_m3s": 437.0,
+      "flow_m3s": 463.0,
       "source_updated_on": "2026-12-19"
     },
     "pichi_picun_leufu": {
@@ -22,7 +22,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=26&z=1702278334",
       "station_name": "PICHI PICUN LEUFU (NUEVA)",
       "kind": "daily_mean",
-      "flow_m3s": 421.0,
+      "flow_m3s": 514.0,
       "source_updated_on": "2026-12-19"
     },
     "arroyito": {
@@ -30,7 +30,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=28&z=1395268860",
       "station_name": "CAMPING Y.P.F.",
       "kind": "daily_mean",
-      "flow_m3s": 419.0,
+      "flow_m3s": 417.0,
       "source_updated_on": "2026-12-19"
     },
     "el_chanar_arroyito": {
@@ -38,7 +38,7 @@
       "detail_url": "https://www.aic.gob.ar/sitio/estaciones-detalle?a=22&z=1343599674",
       "station_name": "ALLEN",
       "kind": "daily_mean",
-      "flow_m3s": 762.0,
+      "flow_m3s": 755.0,
       "source_updated_on": "2026-12-19"
     }
   }
