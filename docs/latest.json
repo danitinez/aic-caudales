@@ -1,6 +1,6 @@
 {
     "version": "v1.2.0",
-    "last_update": "2026-12-20",
+    "last_update": "2026-12-21",
     "sections": [
         {
             "id": "portezuelo_grande",
@@ -9,17 +9,10 @@
             "levels": [
                 {
                     "type": "dispensed",
-                    "date": "2026-12-19",
+                    "date": "2026-12-20",
                     "min": null,
                     "max": null,
                     "dispensed": "18"
-                },
-                {
-                    "type": "programmed",
-                    "date": "2026-12-20",
-                    "min": 18,
-                    "max": 20,
-                    "dispensed": null
                 },
                 {
                     "type": "programmed",
@@ -45,6 +38,13 @@
                 {
                     "type": "programmed",
                     "date": "2026-12-24",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-25",
                     "min": 18,
                     "max": 20,
                     "dispensed": null
@@ -58,17 +58,10 @@
             "levels": [
                 {
                     "type": "dispensed",
-                    "date": "2026-12-19",
+                    "date": "2026-12-20",
                     "min": null,
                     "max": null,
-                    "dispensed": "402"
-                },
-                {
-                    "type": "programmed",
-                    "date": "2026-12-20",
-                    "min": 390,
-                    "max": 410,
-                    "dispensed": null
+                    "dispensed": "395"
                 },
                 {
                     "type": "programmed",
@@ -97,6 +90,13 @@
                     "min": 390,
                     "max": 410,
                     "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-25",
+                    "min": 390,
+                    "max": 410,
+                    "dispensed": null
                 }
             ]
         },
@@ -107,23 +107,16 @@
             "levels": [
                 {
                     "type": "dispensed",
-                    "date": "2026-12-19",
+                    "date": "2026-12-20",
                     "min": null,
                     "max": null,
-                    "dispensed": "271"
-                },
-                {
-                    "type": "programmed",
-                    "date": "2026-12-20",
-                    "min": 400,
-                    "max": 500,
-                    "dispensed": null
+                    "dispensed": "487"
                 },
                 {
                     "type": "programmed",
                     "date": "2026-12-21",
-                    "min": 550,
-                    "max": 650,
+                    "min": 1000,
+                    "max": 1100,
                     "dispensed": null
                 },
                 {
@@ -146,6 +139,13 @@
                     "min": 190,
                     "max": 300,
                     "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-25",
+                    "min": 190,
+                    "max": 300,
+                    "dispensed": null
                 }
             ]
         },
@@ -156,17 +156,10 @@
             "levels": [
                 {
                     "type": "dispensed",
-                    "date": "2026-12-19",
+                    "date": "2026-12-20",
                     "min": null,
                     "max": null,
                     "dispensed": "400"
-                },
-                {
-                    "type": "programmed",
-                    "date": "2026-12-20",
-                    "min": 390,
-                    "max": 410,
-                    "dispensed": null
                 },
                 {
                     "type": "programmed",
@@ -192,6 +185,13 @@
                 {
                     "type": "programmed",
                     "date": "2026-12-24",
+                    "min": 390,
+                    "max": 410,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-25",
                     "min": 390,
                     "max": 410,
                     "dispensed": null
@@ -205,17 +205,10 @@
             "levels": [
                 {
                     "type": "dispensed",
-                    "date": "2026-12-19",
+                    "date": "2026-12-20",
                     "min": null,
                     "max": null,
-                    "dispensed": "802"
-                },
-                {
-                    "type": "programmed",
-                    "date": "2026-12-20",
-                    "min": 780,
-                    "max": 820,
-                    "dispensed": null
+                    "dispensed": "795"
                 },
                 {
                     "type": "programmed",
@@ -241,6 +234,13 @@
                 {
                     "type": "programmed",
                     "date": "2026-12-24",
+                    "min": 780,
+                    "max": 820,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-25",
                     "min": 780,
                     "max": 820,
                     "dispensed": null
