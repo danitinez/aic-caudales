@@ -1,0 +1,251 @@
+{
+    "version": "v1.2.0",
+    "last_update": "2026-12-26",
+    "sections": [
+        {
+            "id": "portezuelo_grande",
+            "title": "Portezuelo Grande",
+            "order": 0,
+            "levels": [
+                {
+                    "type": "dispensed",
+                    "date": "2026-12-25",
+                    "min": null,
+                    "max": null,
+                    "dispensed": "18"
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-26",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-27",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-28",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-29",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-30",
+                    "min": 18,
+                    "max": 20,
+                    "dispensed": null
+                }
+            ]
+        },
+        {
+            "id": "el_chanar",
+            "title": "El Cha\u00f1ar",
+            "order": 1,
+            "levels": [
+                {
+                    "type": "dispensed",
+                    "date": "2026-12-25",
+                    "min": null,
+                    "max": null,
+                    "dispensed": "367"
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-26",
+                    "min": 350,
+                    "max": 365,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-27",
+                    "min": 350,
+                    "max": 370,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-28",
+                    "min": 350,
+                    "max": 370,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-29",
+                    "min": 350,
+                    "max": 370,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-30",
+                    "min": 350,
+                    "max": 370,
+                    "dispensed": null
+                }
+            ]
+        },
+        {
+            "id": "pichi_picun_leufu",
+            "title": "Pichi Pic\u00fan Leuf\u00fa",
+            "order": 2,
+            "levels": [
+                {
+                    "type": "dispensed",
+                    "date": "2026-12-25",
+                    "min": null,
+                    "max": null,
+                    "dispensed": "240"
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-26",
+                    "min": 190,
+                    "max": 300,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-27",
+                    "min": 190,
+                    "max": 300,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-28",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-29",
+                    "min": 350,
+                    "max": 450,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-30",
+                    "min": 350,
+                    "max": 450,
+                    "dispensed": null
+                }
+            ]
+        },
+        {
+            "id": "arroyito",
+            "title": "Arroyito",
+            "order": 3,
+            "levels": [
+                {
+                    "type": "dispensed",
+                    "date": "2026-12-25",
+                    "min": null,
+                    "max": null,
+                    "dispensed": "340"
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-26",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-27",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-28",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-29",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-30",
+                    "min": 300,
+                    "max": 400,
+                    "dispensed": null
+                }
+            ]
+        },
+        {
+            "id": "el_chanar_arroyito",
+            "title": "El Cha\u00f1ar + Arroyito",
+            "order": 4,
+            "levels": [
+                {
+                    "type": "dispensed",
+                    "date": "2026-12-25",
+                    "min": null,
+                    "max": null,
+                    "dispensed": "707"
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-26",
+                    "min": 650,
+                    "max": 765,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-27",
+                    "min": 650,
+                    "max": 770,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-28",
+                    "min": 650,
+                    "max": 770,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-29",
+                    "min": 650,
+                    "max": 770,
+                    "dispensed": null
+                },
+                {
+                    "type": "programmed",
+                    "date": "2026-12-30",
+                    "min": 650,
+                    "max": 770,
+                    "dispensed": null
+                }
+            ]
+        }
+    ]
+}
